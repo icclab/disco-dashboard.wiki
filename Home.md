@@ -1,1 +1,5 @@
-Welcome to the disco-dashboard wiki!
+# Welcome to the DISCO Dashboard wiki!
+
+DISCO Dashboard is a web interface for the DISCO (Distributed Computing cluster orchestration) framework.
+
+Here you will find User Documentation as well as Code base documentation (work on progress).
