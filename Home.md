@@ -2,4 +2,6 @@
 
 DISCO Dashboard is a web interface for the DISCO (Distributed Computing cluster orchestration) framework.
 
-Here you will find User Documentation as well as Code base documentation (work on progress).
+Here you will find User Documentation as well as Code base documentation.
+
+Currently, work on progress.
