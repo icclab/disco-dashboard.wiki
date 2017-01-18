@@ -20,7 +20,7 @@ Here you can find a brief user manual for the dashboard.
 
 From this point you are able to:
 * Deploy/delete a cluster (at least one infrastructure required). 
-* Add/remove account from a cloud infrastructure (currently, only OpenStack is supported).
+* Add account from a cloud infrastructure (currently, only OpenStack is supported).
 * Create/delete groups with a specific description.
 * Create/delete tasks for a specific group. 
 * Add/remove students to a group.
@@ -31,7 +31,6 @@ From this point you are able to:
 2. Click on 'Add' or '+' button.
 3. Fill account credentials. *Dashboard will not store your password. We need it to get data such as images, flavors, and keypairs available.*
 4. Done. You should see a new panel with your credentials on 'Infrastructures' page.
-5. To remove, just click 'Remove' button of chosen infrastructure. *Be sure that no cluster is deployed on this infrastructure*
 
 #### How do I deploy/delete cluster?
 0. Be sure that you've already added at least one infrastructure where cluster can be deployed.
