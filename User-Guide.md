@@ -18,7 +18,7 @@ Here you can find a brief user manual for the dashboard.
 
 ## Step 2: What's next? (for professors)
 
-From this point you are able to:
+#### From this point you are able to:
 * Deploy/delete a cluster (at least one infrastructure required). 
 * Add account from a cloud infrastructure (currently, only OpenStack is supported).
 * Create/delete groups with a specific description.
@@ -71,7 +71,7 @@ From this point you are able to:
 
 ## Step 2: What's next? (for students)
 
-**At first the main page will be empty. **
+**At first the main page will be empty.**
 
 
 **When student is added to one or more groups, groups will be displayed on this page.**
