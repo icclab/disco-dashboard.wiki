@@ -107,6 +107,7 @@ Here you can find a brief user manual for the dashboard.
 [[images/std_view1.jpg]]
 
 **When student is added to one or more groups, groups will be displayed on this page.**
+
 1. Group name.
 
 2. Group description.
