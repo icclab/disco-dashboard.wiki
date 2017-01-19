@@ -107,8 +107,8 @@ Here you can find a brief user manual for the dashboard.
 [[images/std_view1.jpg]]
 
 **When student is added to one or more groups, groups will be displayed on this page.**
-1. Group name
-2. Group description
-3. Group tasks with link to show the task (given by professor, supposed to be done by students)
-4. Group clusters with links to the frameworks (where students can do their tasks)
+1. Group name. 
+2. Group description. 
+3. Group tasks with link to show the task (given by professor, supposed to be done by students). 
+4. Group clusters with links to the frameworks (where students can do their tasks). 
 [[images/std_view2.jpg]]
